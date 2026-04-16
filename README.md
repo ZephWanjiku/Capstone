@@ -105,7 +105,7 @@ df.groupby('Segment')['Sales'].mean()
 
 ### 🔹 Shipping Mode Impact
 
-* Certain shipping modes generate higher sales
+* Standard Class generates the highest sales compared to other shipping modes, making it the most effective delivery option in the dataset.
 * Shipping preferences influence purchase behavior
 
 ### 🔹 Segment vs Shipping Relationship
